@@ -1,0 +1,6 @@
+{
+  "name": "Neon Arena",
+  "description": "A top-down neon-themed real-time multiplayer 2D shooting arena game with online lobbies, bot skirmishes, and fluid joystick controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

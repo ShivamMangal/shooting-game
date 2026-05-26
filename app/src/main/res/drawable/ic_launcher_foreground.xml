@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer concentric circular radar ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#1E293B" />
+        
+    <!-- Main Glowing Red Target Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF1744" />
+
+    <!-- Innermost laser-gold target dot -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M54,54m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Crosshair ticks overlapping -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,16 L54,30 M54,78 L54,92 M16,54 L30,54 M78,54 L92,54"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#00E5FF" />
+</vector>
